@@ -1,0 +1,502 @@
+[
+  {
+    "slug": "logitech-g-pro-x-superlight-double-click",
+    "brand": "Logitech",
+    "model": "Logitech G Pro X Superlight",
+    "switch_type": "Omron D2FC-F-7N (20M) Mechanical",
+    "bounce_threshold_ms": 25,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "TTC White encoder intermittent reverse-scroll ticks after 12-18 months",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g-pro-x-superlight-double-click/"
+  },
+  {
+    "slug": "logitech-g-pro-x-superlight-2-polling",
+    "brand": "Logitech",
+    "model": "Logitech G Pro X Superlight 2",
+    "switch_type": "LIGHTFORCE Hybrid Optical-Mechanical",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Rare reverse tick if dust enters encoder; switches immune to leaf oxidation",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g-pro-x-superlight-2-polling/"
+  },
+  {
+    "slug": "logitech-g502-hero-double-click",
+    "brand": "Logitech",
+    "model": "Logitech G502 Hero",
+    "switch_type": "Omron D2FC-F-K (50M) Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Dual-mode hyper-scroll wheel latch wear or accidental free-spin slip",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g502-hero-double-click/"
+  },
+  {
+    "slug": "logitech-g502-x-switch-test",
+    "brand": "Logitech",
+    "model": "Logitech G502 X / G502 X Plus",
+    "switch_type": "LIGHTFORCE Hybrid Optical-Mechanical",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Stiff scroll wheel click or side-button rattle under heavy thumb grip",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g502-x-switch-test/"
+  },
+  {
+    "slug": "logitech-g305-lightspeed-double-click",
+    "brand": "Logitech",
+    "model": "Logitech G305 Lightspeed",
+    "switch_type": "Omron D2FC-F-7N (10M) Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Occasional scroll jump from pocket lint inside open-shell encoder",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g305-lightspeed-double-click/"
+  },
+  {
+    "slug": "razer-viper-v3-pro-8000hz-polling",
+    "brand": "Razer",
+    "model": "Razer Viper V3 Pro",
+    "switch_type": "Razer Optical Gen-3",
+    "bounce_threshold_ms": 12,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Smooth low-profile encoder; minimal reverse-scroll complaints",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/razer-viper-v3-pro-8000hz-polling/"
+  },
+  {
+    "slug": "razer-deathadder-v3-pro-click-test",
+    "brand": "Razer",
+    "model": "Razer DeathAdder V3 Pro",
+    "switch_type": "Razer Optical Gen-3",
+    "bounce_threshold_ms": 12,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Encoder dust jitter can cause single backward step during fast down-scroll",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/razer-deathadder-v3-pro-click-test/"
+  },
+  {
+    "slug": "razer-basilisk-v3-scroll-encoder-test",
+    "brand": "Razer",
+    "model": "Razer Basilisk V3",
+    "switch_type": "Razer Optical Gen-2",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Smart-Reel auto-clutch gear can misfire or skip notched ticks",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/razer-basilisk-v3-scroll-encoder-test/"
+  },
+  {
+    "slug": "pulsar-x2v2-double-click",
+    "brand": "Pulsar",
+    "model": "Pulsar X2V2",
+    "switch_type": "Raisha Optical Switches",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 4000,
+    "scroll_encoder_issue": "Dust-proof encoder mostly reliable; early batches had sticky click pre-travel",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/pulsar-x2v2-double-click/"
+  },
+  {
+    "slug": "lamzu-atlantis-polling-test",
+    "brand": "Lamzu",
+    "model": "Lamzu Atlantis OG V2 / 4K",
+    "switch_type": "Huano Transparent Blue Shell Pink Dot",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 4000,
+    "scroll_encoder_issue": "TTC Silver encoder feels crisp; check for skipped middle-click detent",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/lamzu-atlantis-polling-test/"
+  },
+  {
+    "slug": "zowie-ec2-cw-click-latency",
+    "brand": "Zowie",
+    "model": "Zowie EC2-CW",
+    "switch_type": "Huano Black Shell Blue Dot (Mechanical)",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "24-step optical/mechanical hybrid wheel can feel loud and skip if hair enters",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/zowie-ec2-cw-click-latency/"
+  },
+  {
+    "slug": "finalmouse-ulx-polling-test",
+    "brand": "Finalmouse",
+    "model": "Finalmouse UltralightX (ULX)",
+    "switch_type": "Omron D2FC-F-K (20M) / Custom Tuned",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Side-wall flex or early scroll-wheel off-center rub on magnesium/carbon shell",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/finalmouse-ulx-polling-test/"
+  },
+  {
+    "slug": "steelseries-aerox-3-double-click",
+    "brand": "SteelSeries",
+    "model": "SteelSeries Aerox 3 Wireless",
+    "switch_type": "Golden Micro IP54 Mechanical",
+    "bounce_threshold_ms": 25,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Honeycomb shell exposes scroll encoder to dust faster than sealed mice",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/steelseries-aerox-3-double-click/"
+  },
+  {
+    "slug": "apple-magic-mouse-click-test",
+    "brand": "Apple",
+    "model": "Apple Magic Mouse (USB-C / Lightning)",
+    "switch_type": "Tactile Dome Switch + Multi-Touch Surface",
+    "bounce_threshold_ms": 35,
+    "max_polling_hz": 125,
+    "scroll_encoder_issue": "Multi-touch surface misinterprets resting index finger as right-click suppression",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/apple-magic-mouse-click-test/"
+  },
+  {
+    "slug": "logitech-mx-master-3s-click-test",
+    "brand": "Logitech",
+    "model": "Logitech MX Master 3S",
+    "switch_type": "Silent Microswitch (Low-Noise Tactile)",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 125,
+    "scroll_encoder_issue": "MagSpeed electromagnetic wheel rarely jumps but can trigger smart-shift prematurely",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-mx-master-3s-click-test/"
+  },
+  {
+    "slug": "logitech-mx-vertical-click-test",
+    "brand": "Logitech",
+    "model": "Logitech MX Vertical",
+    "switch_type": "Omron Standard Tactile Switch",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 125,
+    "scroll_encoder_issue": "Mechanical scroll wheel can reverse-tick after 2+ years of heavy CAD/web scrolling",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-mx-vertical-click-test/"
+  },
+  {
+    "slug": "logitech-g-pro-wireless-double-click",
+    "brand": "Logitech",
+    "model": "Logitech G Pro Wireless (GPW)",
+    "switch_type": "Omron D2FC-F-K (50M) Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Known reverse-scroll bounce from encoder wear on early serial batches",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g-pro-wireless-double-click/"
+  },
+  {
+    "slug": "logitech-g703-lightspeed-double-click",
+    "brand": "Logitech",
+    "model": "Logitech G703 Lightspeed",
+    "switch_type": "Omron D2FC-F-K (50M) Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Very common scroll-wheel encoder jumping opposite direction within 12 months",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g703-lightspeed-double-click/"
+  },
+  {
+    "slug": "logitech-g903-hero-double-click",
+    "brand": "Logitech",
+    "model": "Logitech G903 HERO",
+    "switch_type": "Omron D2FC-F-K (50M) Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Hyper-fast metal wheel tilt switches sometimes lose lateral click feel",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g903-hero-double-click/"
+  },
+  {
+    "slug": "logitech-g203-lightsync-double-click",
+    "brand": "Logitech",
+    "model": "Logitech G203 Lightsync",
+    "switch_type": "Omron D2FC-F-7N (10M) Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Basic Kailh/TTC encoder accumulates lint quickly on budget desks",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g203-lightsync-double-click/"
+  },
+  {
+    "slug": "logitech-g403-hero-click-test",
+    "brand": "Logitech",
+    "model": "Logitech G403 Hero",
+    "switch_type": "Omron D2FC-F-K (50M) Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Frequent upward/downward reverse scroll ticks after extended daily use",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/logitech-g403-hero-click-test/"
+  },
+  {
+    "slug": "razer-viper-v2-pro-polling-test",
+    "brand": "Razer",
+    "model": "Razer Viper V2 Pro",
+    "switch_type": "Razer Optical Gen-3",
+    "bounce_threshold_ms": 12,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Crisp scroll encoder; rare middle-click mushiness after heavy ping use",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/razer-viper-v2-pro-polling-test/"
+  },
+  {
+    "slug": "razer-deathadder-v2-click-test",
+    "brand": "Razer",
+    "model": "Razer DeathAdder V2",
+    "switch_type": "Razer Optical Gen-2",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Tactile wheel detent can soften slightly after 2+ years of heavy play",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/razer-deathadder-v2-click-test/"
+  },
+  {
+    "slug": "razer-naga-v2-pro-button-test",
+    "brand": "Razer",
+    "model": "Razer Naga V2 Pro",
+    "switch_type": "Razer Optical Gen-3",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "HyperScroll Pro wheel customizable tension can stutter if dust collects in collar",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/razer-naga-v2-pro-button-test/"
+  },
+  {
+    "slug": "razer-orochi-v2-double-click",
+    "brand": "Razer",
+    "model": "Razer Orochi V2",
+    "switch_type": "Razer Mechanical Gen-2 (Kailh)",
+    "bounce_threshold_ms": 25,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Compact encoder prone to slight dust jitter in travel backpacks",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/razer-orochi-v2-double-click/"
+  },
+  {
+    "slug": "razer-cobra-pro-click-test",
+    "brand": "Razer",
+    "model": "Razer Cobra Pro",
+    "switch_type": "Razer Optical Gen-3",
+    "bounce_threshold_ms": 12,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Balanced optical wheel notch; reliable side-button travel",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/razer-cobra-pro-click-test/"
+  },
+  {
+    "slug": "glorious-model-o-double-click",
+    "brand": "Glorious",
+    "model": "Glorious Model O (Original)",
+    "switch_type": "Omron 20M Mechanical",
+    "bounce_threshold_ms": 25,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Early batches experienced loose wheel bearings and skipped ticks",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/glorious-model-o-double-click/"
+  },
+  {
+    "slug": "glorious-model-d-double-click",
+    "brand": "Glorious",
+    "model": "Glorious Model D (Wired / Wireless)",
+    "switch_type": "Omron 20M / Kailh GM 8.0",
+    "bounce_threshold_ms": 25,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Slight squeaking or reverse ticks on heavy browser scroll sessions",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/glorious-model-d-double-click/"
+  },
+  {
+    "slug": "glorious-model-o-2-polling-test",
+    "brand": "Glorious",
+    "model": "Glorious Model O 2 (Pro / Wireless)",
+    "switch_type": "Glorious Optical (BAMF 2.0)",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Tighter encoder tolerances than gen-1 Model O",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/glorious-model-o-2-polling-test/"
+  },
+  {
+    "slug": "steelseries-rival-3-double-click",
+    "brand": "SteelSeries",
+    "model": "SteelSeries Rival 3",
+    "switch_type": "SteelSeries 60M Mechanical",
+    "bounce_threshold_ms": 25,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Budget encoder can introduce single ghost up-ticks when scrolling fast",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/steelseries-rival-3-double-click/"
+  },
+  {
+    "slug": "steelseries-prime-wireless-click-test",
+    "brand": "SteelSeries",
+    "model": "SteelSeries Prime Wireless",
+    "switch_type": "Prestige OM Optical-Magnetic",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Firm tactile wheel click with low reverse-scroll incidence",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/steelseries-prime-wireless-click-test/"
+  },
+  {
+    "slug": "steelseries-aerox-5-scroll-test",
+    "brand": "SteelSeries",
+    "model": "SteelSeries Aerox 5 Wireless",
+    "switch_type": "Golden Micro IP54 Mechanical",
+    "bounce_threshold_ms": 25,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Open cutout shell can trap dust around wheel shaft; blow clean periodically",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/steelseries-aerox-5-scroll-test/"
+  },
+  {
+    "slug": "corsair-dark-core-rgb-pro-click-test",
+    "brand": "Corsair",
+    "model": "Corsair Dark Core RGB Pro SE",
+    "switch_type": "Omron 50M Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 2000,
+    "scroll_encoder_issue": "Thick rubberized wheel can loosen slightly over long-term use",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/corsair-dark-core-rgb-pro-click-test/"
+  },
+  {
+    "slug": "corsair-scimitar-rgb-elite-button-test",
+    "brand": "Corsair",
+    "model": "Corsair Scimitar RGB Elite",
+    "switch_type": "Omron 50M Mechanical",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Check middle-click and scroll tension if wheel feels stiff",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/corsair-scimitar-rgb-elite-button-test/"
+  },
+  {
+    "slug": "corsair-m65-rgb-ultra-click-test",
+    "brand": "Corsair",
+    "model": "Corsair M65 RGB Ultra Wireless",
+    "switch_type": "Omron Optical Primary Switches",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 2000,
+    "scroll_encoder_issue": "Machined aluminum wheel housing resists debris ingress well",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/corsair-m65-rgb-ultra-click-test/"
+  },
+  {
+    "slug": "hyperx-pulsefire-haste-2-polling",
+    "brand": "HyperX",
+    "model": "HyperX Pulsefire Haste 2",
+    "switch_type": "HyperX 100M Tactile Mechanical",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "TTC Gold Dustproof encoder offers reliable step integrity",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/hyperx-pulsefire-haste-2-polling/"
+  },
+  {
+    "slug": "endgame-gear-xm2we-click-test",
+    "brand": "Endgame Gear",
+    "model": "Endgame Gear XM2we",
+    "switch_type": "Kailh GO Optical Switches",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Kailh Dustproof encoder delivers crisp notched feedback",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/endgame-gear-xm2we-click-test/"
+  },
+  {
+    "slug": "endgame-gear-op1-8k-polling",
+    "brand": "Endgame Gear",
+    "model": "Endgame Gear OP1 8k",
+    "switch_type": "Kailh GX Mechanical (Hot-Swap)",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Firm wheel encoder tuned for minimal accidental scroll jumps",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/endgame-gear-op1-8k-polling/"
+  },
+  {
+    "slug": "wlmouse-beast-x-polling-test",
+    "brand": "WLMOUSE",
+    "model": "WLMOUSE Beast X / Beast X 8K",
+    "switch_type": "Omron Optical Microswitches",
+    "bounce_threshold_ms": 12,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "TTC Silver encoder; lightweight magnesium shell amplifies wheel acoustics",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/wlmouse-beast-x-polling-test/"
+  },
+  {
+    "slug": "ninjutso-sora-v2-click-test",
+    "brand": "Ninjutso",
+    "model": "Ninjutso Sora V2",
+    "switch_type": "Omron Optical Microswitches",
+    "bounce_threshold_ms": 12,
+    "max_polling_hz": 8000,
+    "scroll_encoder_issue": "Tight encoder mounting; verify middle-click actuation force",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/ninjutso-sora-v2-click-test/"
+  },
+  {
+    "slug": "vaxee-xe-wireless-polling-test",
+    "brand": "VAXEE",
+    "model": "VAXEE XE Wireless",
+    "switch_type": "Huano 60g Mechanical (Tuned)",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 4000,
+    "scroll_encoder_issue": "Loud 24-step wheel avoids accidental ticks in competitive FPS play",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/vaxee-xe-wireless-polling-test/"
+  },
+  {
+    "slug": "zowie-u2-wireless-click-test",
+    "brand": "Zowie",
+    "model": "Zowie U2",
+    "switch_type": "Huano Mechanical (Custom Curve)",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Distinct Zowie tactile scroll steps resist ghost ticks well",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/zowie-u2-wireless-click-test/"
+  },
+  {
+    "slug": "zowie-fk2-c-latency-test",
+    "brand": "Zowie",
+    "model": "Zowie FK2-C",
+    "switch_type": "Huano Black Shell Blue Dot",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "16/24-step mechanical scroll wheel; check for double-skipping on older units",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/zowie-fk2-c-latency-test/"
+  },
+  {
+    "slug": "zowie-s2-c-click-test",
+    "brand": "Zowie",
+    "model": "Zowie S2-C",
+    "switch_type": "Huano Mechanical",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Crisp scroll detent; dust buildup can soften wheel steps",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/zowie-s2-c-click-test/"
+  },
+  {
+    "slug": "pulsar-xlite-v3-click-test",
+    "brand": "Pulsar",
+    "model": "Pulsar Xlite V3",
+    "switch_type": "Raisha Optical Switches",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 4000,
+    "scroll_encoder_issue": "Pulsar Blue encoder designed to suppress reverse-scroll dust failures",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/pulsar-xlite-v3-click-test/"
+  },
+  {
+    "slug": "lamzu-thorn-polling-test",
+    "brand": "Lamzu",
+    "model": "Lamzu Thorn",
+    "switch_type": "Raisha Optical Switches",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 4000,
+    "scroll_encoder_issue": "TTC Silver encoder delivers crisp low-resistance steps",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/lamzu-thorn-polling-test/"
+  },
+  {
+    "slug": "keychron-m3-polling-test",
+    "brand": "Keychron",
+    "model": "Keychron M3 / M3 Mini",
+    "switch_type": "Kailh GM 8.0 Mechanical",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 4000,
+    "scroll_encoder_issue": "Standard dustproof encoder; rare tick skip in dusty setups",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/keychron-m3-polling-test/"
+  },
+  {
+    "slug": "asus-rog-harpe-ace-click-test",
+    "brand": "ASUS",
+    "model": "ASUS ROG Harpe Ace Aim Lab Edition",
+    "switch_type": "ROG Micro Switch (70M Mechanical)",
+    "bounce_threshold_ms": 20,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Smooth low-tension encoder; reliable middle-click travel",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/asus-rog-harpe-ace-click-test/"
+  },
+  {
+    "slug": "roccat-kone-pro-scroll-test",
+    "brand": "Roccat / Turtle Beach",
+    "model": "Roccat / Turtle Beach Kone Pro (Air)",
+    "switch_type": "Titan Optical Switches",
+    "bounce_threshold_ms": 15,
+    "max_polling_hz": 1000,
+    "scroll_encoder_issue": "Titan Wheel Pro aluminum encoder occasionally develops phantom up-scrolls",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/roccat-kone-pro-scroll-test/"
+  },
+  {
+    "slug": "microsoft-surface-precision-mouse-test",
+    "brand": "Microsoft",
+    "model": "Microsoft Surface Precision Mouse",
+    "switch_type": "Omron Standard Productivity Switch",
+    "bounce_threshold_ms": 30,
+    "max_polling_hz": 125,
+    "scroll_encoder_issue": "Smooth magnetic/detent toggle wheel; inspect button wear on left edge",
+    "live_diagnostic_url": "https://testinput.com/mouse-test/microsoft-surface-precision-mouse-test/"
+  }
+]

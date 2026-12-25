@@ -1,0 +1,402 @@
+[
+  {
+    "slug": "ps5-dualsense-stick-drift",
+    "brand": "Sony",
+    "model": "PS5 DualSense (CFI-ZCT1W)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "7% - 9%",
+    "recommended_deadzone_pct": "5% - 10%",
+    "rma_warranty_threshold": "Resting offset >10% (0.10) or erratic voltage spikes under 1-year Sony warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/ps5-dualsense-stick-drift/"
+  },
+  {
+    "slug": "ps5-dualsense-edge-deadzone",
+    "brand": "Sony",
+    "model": "PS5 DualSense Edge",
+    "stick_sensor_type": "ALPS Potentiometer (Replaceable Module)",
+    "typical_circularity_error_pct": "6% - 8%",
+    "recommended_deadzone_pct": "4% - 8%",
+    "rma_warranty_threshold": "Replaceable stick module offset >8% or jitter inside circular sweep",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/ps5-dualsense-edge-deadzone/"
+  },
+  {
+    "slug": "ps4-dualshock-4-stick-drift",
+    "brand": "Sony",
+    "model": "PS4 DualShock 4 (CUH-ZCT2)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "8% - 11%",
+    "recommended_deadzone_pct": "6% - 12%",
+    "rma_warranty_threshold": "Constant resting offset >10% or jittery diagonal tracking on V2 board",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/ps4-dualshock-4-stick-drift/"
+  },
+  {
+    "slug": "xbox-series-x-stick-drift",
+    "brand": "Microsoft",
+    "model": "Xbox Series X|S Wireless (Model 1914)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "9% - 13%",
+    "recommended_deadzone_pct": "6% - 12%",
+    "rma_warranty_threshold": "Resting drift >10% or stuck axis beyond 90-day standard (1-yr EU) warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/xbox-series-x-stick-drift/"
+  },
+  {
+    "slug": "xbox-elite-series-2-deadzone",
+    "brand": "Microsoft",
+    "model": "Xbox Elite Series 2",
+    "stick_sensor_type": "ALPS Potentiometer (Adjustable Tension)",
+    "typical_circularity_error_pct": "8% - 12%",
+    "recommended_deadzone_pct": "5% - 10%",
+    "rma_warranty_threshold": "Resting drift >8% at lowest tension or bumper double-register within 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/xbox-elite-series-2-deadzone/"
+  },
+  {
+    "slug": "nintendo-switch-joycon-drift",
+    "brand": "Nintendo",
+    "model": "Nintendo Switch Joy-Con (L/R)",
+    "stick_sensor_type": "Compact Sliding Carbon Track",
+    "typical_circularity_error_pct": "7% - 12%",
+    "recommended_deadzone_pct": "8% - 15%",
+    "rma_warranty_threshold": "Any persistent uncommanded drift (free Nintendo repair program in US/CA/UK/EU)",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/nintendo-switch-joycon-drift/"
+  },
+  {
+    "slug": "nintendo-switch-pro-controller-drift",
+    "brand": "Nintendo",
+    "model": "Nintendo Switch Pro Controller",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "8% - 12%",
+    "recommended_deadzone_pct": "6% - 12%",
+    "rma_warranty_threshold": "Resting drift >10% or missed snap-back under Nintendo 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/nintendo-switch-pro-controller-drift/"
+  },
+  {
+    "slug": "steam-deck-stick-drift",
+    "brand": "Valve",
+    "model": "Steam Deck (LCD)",
+    "stick_sensor_type": "ALPS Potentiometer (Capacitive Top)",
+    "typical_circularity_error_pct": "6% - 10%",
+    "recommended_deadzone_pct": "6% - 12%",
+    "rma_warranty_threshold": "Resting drift >10% after thumbstick_cal routine within Valve 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/steam-deck-stick-drift/"
+  },
+  {
+    "slug": "steam-deck-oled-deadzone",
+    "brand": "Valve",
+    "model": "Steam Deck OLED",
+    "stick_sensor_type": "Revised ALPS Potentiometer (Capacitive)",
+    "typical_circularity_error_pct": "5% - 9%",
+    "recommended_deadzone_pct": "5% - 9%",
+    "rma_warranty_threshold": "Resting drift >9% or snap-back rebound spikes under Valve 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/steam-deck-oled-deadzone/"
+  },
+  {
+    "slug": "asus-rog-ally-deadzone",
+    "brand": "ASUS",
+    "model": "ROG Ally (RC71L)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "6% - 10%",
+    "recommended_deadzone_pct": "6% - 10%",
+    "rma_warranty_threshold": "Uncommanded drift >10% or dead inner response zone (>15% deadzone)",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/asus-rog-ally-deadzone/"
+  },
+  {
+    "slug": "asus-rog-ally-x-stick-drift",
+    "brand": "ASUS",
+    "model": "ROG Ally X (RC72LA)",
+    "stick_sensor_type": "Reinforced ALPS Potentiometer",
+    "typical_circularity_error_pct": "5% - 8%",
+    "recommended_deadzone_pct": "4% - 8%",
+    "rma_warranty_threshold": "Resting drift >8% or uneven axial tension under 1-year ASUS warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/asus-rog-ally-x-stick-drift/"
+  },
+  {
+    "slug": "lenovo-legion-go-stick-test",
+    "brand": "Lenovo",
+    "model": "Legion Go (8APU1)",
+    "stick_sensor_type": "Hall Effect Joystick",
+    "typical_circularity_error_pct": "1% - 3%",
+    "recommended_deadzone_pct": "2% - 5%",
+    "rma_warranty_threshold": "Center offset >5% or asymmetric max reach (<0.95) under 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/lenovo-legion-go-stick-test/"
+  },
+  {
+    "slug": "msi-claw-hall-effect-test",
+    "brand": "MSI",
+    "model": "MSI Claw A1M",
+    "stick_sensor_type": "Hall Effect Joystick",
+    "typical_circularity_error_pct": "1% - 4%",
+    "recommended_deadzone_pct": "2% - 6%",
+    "rma_warranty_threshold": "Magnetic sensor offset >6% or failed full-scale diagonal output",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/msi-claw-hall-effect-test/"
+  },
+  {
+    "slug": "8bitdo-ultimate-hall-effect-test",
+    "brand": "8BitDo",
+    "model": "Ultimate Bluetooth / 2.4g (Hall Effect)",
+    "stick_sensor_type": "Hall Effect (Gulikit)",
+    "typical_circularity_error_pct": "0.5% - 2.5%",
+    "recommended_deadzone_pct": "1% - 4%",
+    "rma_warranty_threshold": "Resting offset >4% or circularity error >5% under 1-year 8BitDo warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/8bitdo-ultimate-hall-effect-test/"
+  },
+  {
+    "slug": "8bitdo-pro-2-stick-drift",
+    "brand": "8BitDo",
+    "model": "8BitDo Pro 2 (Hall Effect Edition)",
+    "stick_sensor_type": "Hall Effect (or Legacy ALPS)",
+    "typical_circularity_error_pct": "1% - 4%",
+    "recommended_deadzone_pct": "2% - 6%",
+    "rma_warranty_threshold": "Drift >5% on Hall Effect revision or >10% on original ALPS revision",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/8bitdo-pro-2-stick-drift/"
+  },
+  {
+    "slug": "8bitdo-sn30-pro-deadzone",
+    "brand": "8BitDo",
+    "model": "8BitDo SN30 Pro",
+    "stick_sensor_type": "Hall Effect (Rev 2) / ALPS (Rev 1)",
+    "typical_circularity_error_pct": "2% - 5%",
+    "recommended_deadzone_pct": "3% - 7%",
+    "rma_warranty_threshold": "Center deviation >7% or stuck snap-back after rapid flicks",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/8bitdo-sn30-pro-deadzone/"
+  },
+  {
+    "slug": "gulikit-kingkong-2-circularity",
+    "brand": "GuliKit",
+    "model": "KingKong 2 Pro (NS09)",
+    "stick_sensor_type": "Hall Effect (Patented Magnetic)",
+    "typical_circularity_error_pct": "0.2% - 1.5%",
+    "recommended_deadzone_pct": "0% - 3%",
+    "rma_warranty_threshold": "Circularity error >4% or center drift >4% under 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/gulikit-kingkong-2-circularity/"
+  },
+  {
+    "slug": "gulikit-kk3-max-circularity",
+    "brand": "GuliKit",
+    "model": "KK3 Max (NS39)",
+    "stick_sensor_type": "Hall Effect (1000Hz Hyperlink)",
+    "typical_circularity_error_pct": "0.2% - 1.2%",
+    "recommended_deadzone_pct": "0% - 3%",
+    "rma_warranty_threshold": "Polling jitter >3ms or circularity error >3.5% under warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/gulikit-kk3-max-circularity/"
+  },
+  {
+    "slug": "scuf-reflex-pro-drift",
+    "brand": "SCUF",
+    "model": "SCUF Reflex Pro (PS5)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "7% - 10%",
+    "recommended_deadzone_pct": "5% - 10%",
+    "rma_warranty_threshold": "Resting drift >10% or erratic paddle-adjacent interference within 6-month SCUF warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/scuf-reflex-pro-drift/"
+  },
+  {
+    "slug": "scuf-envision-pro-drift",
+    "brand": "SCUF",
+    "model": "SCUF Envision Pro (PC)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "6% - 10%",
+    "recommended_deadzone_pct": "4% - 9%",
+    "rma_warranty_threshold": "Resting offset >9% or iCUE software deadzone mismatch under warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/scuf-envision-pro-drift/"
+  },
+  {
+    "slug": "scuf-instinct-pro-deadzone",
+    "brand": "SCUF",
+    "model": "SCUF Instinct Pro (Xbox/PC)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "8% - 12%",
+    "recommended_deadzone_pct": "5% - 10%",
+    "rma_warranty_threshold": "Resting drift >10% or loose tension snap-back within 6-month warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/scuf-instinct-pro-deadzone/"
+  },
+  {
+    "slug": "razer-wolverine-v2-deadzone",
+    "brand": "Razer",
+    "model": "Wolverine V2 Chroma",
+    "stick_sensor_type": "ALPS Potentiometer (Wired)",
+    "typical_circularity_error_pct": "7% - 11%",
+    "recommended_deadzone_pct": "4% - 9%",
+    "rma_warranty_threshold": "Resting drift >10% or Mecha-Tactile button double-input within 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/razer-wolverine-v2-deadzone/"
+  },
+  {
+    "slug": "razer-wolverine-v3-pro-hall-effect",
+    "brand": "Razer",
+    "model": "Wolverine V3 Pro",
+    "stick_sensor_type": "Hall Effect (Pro Wireless)",
+    "typical_circularity_error_pct": "0.5% - 2.5%",
+    "recommended_deadzone_pct": "1% - 4%",
+    "rma_warranty_threshold": "Hall sensor drift >4% or wireless HyperSpeed dropout spikes",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/razer-wolverine-v3-pro-hall-effect/"
+  },
+  {
+    "slug": "gamesir-g7-se-calibration",
+    "brand": "GameSir",
+    "model": "GameSir G7 SE",
+    "stick_sensor_type": "Hall Effect (Wired Xbox)",
+    "typical_circularity_error_pct": "0.3% - 1.5%",
+    "recommended_deadzone_pct": "0% - 3%",
+    "rma_warranty_threshold": "Center offset >3% or circularity error >4% under 1-year GameSir warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/gamesir-g7-se-calibration/"
+  },
+  {
+    "slug": "gamesir-cyclone-2-tmr-test",
+    "brand": "GameSir",
+    "model": "GameSir Cyclone 2",
+    "stick_sensor_type": "TMR (Mag-Res Magnetic)",
+    "typical_circularity_error_pct": "0.2% - 1.0%",
+    "recommended_deadzone_pct": "0% - 2%",
+    "rma_warranty_threshold": "Circularity error >3% or resting jitter >2.5% under warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/gamesir-cyclone-2-tmr-test/"
+  },
+  {
+    "slug": "gamesir-t4-kaleid-deadzone",
+    "brand": "GameSir",
+    "model": "GameSir T4 Kaleid",
+    "stick_sensor_type": "Hall Effect (Transparent Wired)",
+    "typical_circularity_error_pct": "0.5% - 2.0%",
+    "recommended_deadzone_pct": "1% - 4%",
+    "rma_warranty_threshold": "Resting drift >4% or asymmetric stick travel after drop/impact",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/gamesir-t4-kaleid-deadzone/"
+  },
+  {
+    "slug": "flydigi-vader-4-pro-deadzone",
+    "brand": "Flydigi",
+    "model": "Flydigi Vader 4 Pro",
+    "stick_sensor_type": "Hall Effect (Adjustable Tension)",
+    "typical_circularity_error_pct": "0.5% - 2.0%",
+    "recommended_deadzone_pct": "0% - 4%",
+    "rma_warranty_threshold": "Drift >4% across tension rings or latency spikes in 1000Hz mode",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/flydigi-vader-4-pro-deadzone/"
+  },
+  {
+    "slug": "flydigi-apex-4-stick-test",
+    "brand": "Flydigi",
+    "model": "Flydigi Apex 4",
+    "stick_sensor_type": "Alloy Force-Adjustable Hall Effect",
+    "typical_circularity_error_pct": "0.5% - 2.0%",
+    "recommended_deadzone_pct": "0% - 4%",
+    "rma_warranty_threshold": "Alloy gimbal binding or center drift >4% under 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/flydigi-apex-4-stick-test/"
+  },
+  {
+    "slug": "turtle-beach-stealth-ultra-deadzone",
+    "brand": "Turtle Beach",
+    "model": "Stealth Ultra",
+    "stick_sensor_type": "AntiDrift Hall Effect",
+    "typical_circularity_error_pct": "0.5% - 2.5%",
+    "recommended_deadzone_pct": "1% - 4%",
+    "rma_warranty_threshold": "Center deviation >5% or wireless dock sync issues under 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/turtle-beach-stealth-ultra-deadzone/"
+  },
+  {
+    "slug": "victrix-pro-bfg-stick-drift",
+    "brand": "PDP / Victrix",
+    "model": "Victrix Pro BFG",
+    "stick_sensor_type": "ALPS (Standard) / Hall Effect Module",
+    "typical_circularity_error_pct": "6% - 10% (ALPS) / 1% - 3% (Hall)",
+    "recommended_deadzone_pct": "4% - 9%",
+    "rma_warranty_threshold": "Module offset >9% (ALPS) or >4% (Hall) under 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/victrix-pro-bfg-stick-drift/"
+  },
+  {
+    "slug": "powera-enhanced-xbox-stick-drift",
+    "brand": "PowerA",
+    "model": "Enhanced Wired Controller (Xbox)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "9% - 14%",
+    "recommended_deadzone_pct": "7% - 13%",
+    "rma_warranty_threshold": "Resting offset >12% or erratic axis spikes under 2-year PowerA warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/powera-enhanced-xbox-stick-drift/"
+  },
+  {
+    "slug": "powera-ops-v3-hall-effect-test",
+    "brand": "PowerA",
+    "model": "OPS v3 Pro Wireless",
+    "stick_sensor_type": "Hall Effect (Lumectra)",
+    "typical_circularity_error_pct": "0.5% - 2.5%",
+    "recommended_deadzone_pct": "1% - 4%",
+    "rma_warranty_threshold": "Hall Effect drift >4% or circularity error >5% under 2-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/powera-ops-v3-hall-effect-test/"
+  },
+  {
+    "slug": "hori-split-pad-pro-drift",
+    "brand": "HORI",
+    "model": "Split Pad Pro (Switch)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "8% - 12%",
+    "recommended_deadzone_pct": "7% - 12%",
+    "rma_warranty_threshold": "Resting drift >10% or rail disconnect flicker within 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/hori-split-pad-pro-drift/"
+  },
+  {
+    "slug": "nintendo-gamecube-controller-drift",
+    "brand": "Nintendo",
+    "model": "GameCube Controller (OEM / Smash)",
+    "stick_sensor_type": "ALPS/Noble Potentiometer (Octagonal Gate)",
+    "typical_circularity_error_pct": "12% - 22% (Octagonal Gate)",
+    "recommended_deadzone_pct": "10% - 15%",
+    "rma_warranty_threshold": "Resting offset >12% or severe snap-back overshoot (>0.35 opposite axis)",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/nintendo-gamecube-controller-drift/"
+  },
+  {
+    "slug": "xbox-one-controller-stick-drift",
+    "brand": "Microsoft",
+    "model": "Xbox One Wireless (Model 1708)",
+    "stick_sensor_type": "ALPS Potentiometer",
+    "typical_circularity_error_pct": "9% - 13%",
+    "recommended_deadzone_pct": "6% - 12%",
+    "rma_warranty_threshold": "Resting offset >10% or deadzone snap-back wear",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/xbox-one-controller-stick-drift/"
+  },
+  {
+    "slug": "ps3-dualshock-3-stick-drift",
+    "brand": "Sony",
+    "model": "PS3 DualShock 3 (SIXAXIS)",
+    "stick_sensor_type": "ALPS Potentiometer (Legacy)",
+    "typical_circularity_error_pct": "10% - 15%",
+    "recommended_deadzone_pct": "8% - 14%",
+    "rma_warranty_threshold": "Phantom inputs (ribbons) or resting drift >12% on used units",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/ps3-dualshock-3-stick-drift/"
+  },
+  {
+    "slug": "backbone-one-stick-drift",
+    "brand": "Backbone",
+    "model": "Backbone One (USB-C / Lightning)",
+    "stick_sensor_type": "Compact Switch-Style Potentiometer",
+    "typical_circularity_error_pct": "7% - 12%",
+    "recommended_deadzone_pct": "8% - 14%",
+    "rma_warranty_threshold": "Uncommanded drift >10% or failed L3/R3 click within 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/backbone-one-stick-drift/"
+  },
+  {
+    "slug": "razer-kishi-v2-deadzone",
+    "brand": "Razer",
+    "model": "Razer Kishi V2",
+    "stick_sensor_type": "Compact Potentiometer",
+    "typical_circularity_error_pct": "7% - 11%",
+    "recommended_deadzone_pct": "6% - 12%",
+    "rma_warranty_threshold": "Resting drift >10% or microswitch bounce within 1-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/razer-kishi-v2-deadzone/"
+  },
+  {
+    "slug": "logitech-f310-deadzone-test",
+    "brand": "Logitech",
+    "model": "Logitech F310 (Wired)",
+    "stick_sensor_type": "ALPS Potentiometer (Large Inner Deadzone)",
+    "typical_circularity_error_pct": "10% - 16%",
+    "recommended_deadzone_pct": "10% - 18%",
+    "rma_warranty_threshold": "Axis dropout or stuck center >15% under 3-year Logitech warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/logitech-f310-deadzone-test/"
+  },
+  {
+    "slug": "logitech-f710-stick-drift",
+    "brand": "Logitech",
+    "model": "Logitech F710 (Wireless)",
+    "stick_sensor_type": "ALPS Potentiometer (2.4GHz)",
+    "typical_circularity_error_pct": "10% - 16%",
+    "recommended_deadzone_pct": "10% - 18%",
+    "rma_warranty_threshold": "Stuck wireless frames, dropped inputs, or drift >15% under 3-year warranty",
+    "live_diagnostic_url": "https://testinput.com/gamepad-test/logitech-f710-stick-drift/"
+  }
+]

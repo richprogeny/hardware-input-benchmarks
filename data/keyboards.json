@@ -1,0 +1,402 @@
+[
+  {
+    "slug": "keychron-k2-key-chatter",
+    "brand": "Keychron",
+    "model": "Keychron K2 (V2 / HE)",
+    "switch_architecture": "Hot-swap Mechanical (Gateron)",
+    "chatter_window_ms": 40,
+    "layout_preset": "75%",
+    "nkro_support": "NKRO (Wired) / 6KRO (BT)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/keychron-k2-key-chatter/"
+  },
+  {
+    "slug": "keychron-q1-pro-nkro-test",
+    "brand": "Keychron",
+    "model": "Keychron Q1 Pro",
+    "switch_architecture": "Gasket Hot-swap Mechanical",
+    "chatter_window_ms": 40,
+    "layout_preset": "75%",
+    "nkro_support": "Full NKRO (Wired) / 6KRO (BT)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/keychron-q1-pro-nkro-test/"
+  },
+  {
+    "slug": "wooting-60he-rapid-trigger-test",
+    "brand": "Wooting",
+    "model": "Wooting 60HE / 60HE+",
+    "switch_architecture": "Hall Effect Magnetic (Lekker)",
+    "chatter_window_ms": 25,
+    "layout_preset": "60%",
+    "nkro_support": "Full NKRO (Analog 1000Hz)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/wooting-60he-rapid-trigger-test/"
+  },
+  {
+    "slug": "wooting-80he-actuation-test",
+    "brand": "Wooting",
+    "model": "Wooting 80HE",
+    "switch_architecture": "Hall Effect Magnetic (Lekker V2)",
+    "chatter_window_ms": 25,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO (True 8000Hz)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/wooting-80he-actuation-test/"
+  },
+  {
+    "slug": "macbook-butterfly-keyboard-double-typing",
+    "brand": "Apple",
+    "model": "MacBook Pro/Air (2016-2019 Butterfly)",
+    "switch_architecture": "Butterfly Scissor Mechanism",
+    "chatter_window_ms": 45,
+    "layout_preset": "Mac ANSI",
+    "nkro_support": "6KRO (Internal USB/SPI)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/macbook-butterfly-keyboard-double-typing/"
+  },
+  {
+    "slug": "macbook-pro-m1-m4-keyboard-test",
+    "brand": "Apple",
+    "model": "MacBook Pro 14\"/16\" (M1-M4 Magic)",
+    "switch_architecture": "Magic Scissor Mechanism",
+    "chatter_window_ms": 40,
+    "layout_preset": "Mac ANSI",
+    "nkro_support": "6KRO (Internal SPI)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/macbook-pro-m1-m4-keyboard-test/"
+  },
+  {
+    "slug": "corsair-k70-key-chatter",
+    "brand": "Corsair",
+    "model": "Corsair K70 RGB (Pro / MK.2)",
+    "switch_architecture": "Cherry MX / OPX Optical",
+    "chatter_window_ms": 40,
+    "layout_preset": "Full",
+    "nkro_support": "Full NKRO (Up to 8000Hz)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/corsair-k70-key-chatter/"
+  },
+  {
+    "slug": "razer-huntsman-mini-optical-test",
+    "brand": "Razer",
+    "model": "Razer Huntsman Mini (60%)",
+    "switch_architecture": "Razer Optical (Linear Red / Clicky Purple)",
+    "chatter_window_ms": 25,
+    "layout_preset": "60%",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/razer-huntsman-mini-optical-test/"
+  },
+  {
+    "slug": "logitech-g915-double-typing",
+    "brand": "Logitech",
+    "model": "Logitech G915 / G915 TKL",
+    "switch_architecture": "Low-Profile GL Mechanical (Kailh Choc)",
+    "chatter_window_ms": 45,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO (Lightspeed/USB)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/logitech-g915-double-typing/"
+  },
+  {
+    "slug": "nuphy-air75-chatter-test",
+    "brand": "NuPhy",
+    "model": "NuPhy Air75 (V1 / V2)",
+    "switch_architecture": "Low-Profile Hot-Swap Mechanical (Gateron)",
+    "chatter_window_ms": 40,
+    "layout_preset": "75%",
+    "nkro_support": "NKRO (Wired) / 6KRO (BT)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/nuphy-air75-chatter-test/"
+  },
+  {
+    "slug": "anne-pro-2-key-test",
+    "brand": "Obinslab",
+    "model": "Anne Pro 2",
+    "switch_architecture": "Soldered Mechanical (Gateron/Kailh/Cherry)",
+    "chatter_window_ms": 40,
+    "layout_preset": "60%",
+    "nkro_support": "Full NKRO (Wired)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/anne-pro-2-key-test/"
+  },
+  {
+    "slug": "ducky-one-3-chatter-test",
+    "brand": "Ducky",
+    "model": "Ducky One 3 (Mini / SF / TKL)",
+    "switch_architecture": "Hot-swap Mechanical (Cherry MX)",
+    "chatter_window_ms": 40,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/ducky-one-3-chatter-test/"
+  },
+  {
+    "slug": "hhkb-topre-key-test",
+    "brand": "PFU / HHKB",
+    "model": "HHKB Professional Hybrid",
+    "switch_architecture": "Topre Electro-Capacitive (45g)",
+    "chatter_window_ms": 35,
+    "layout_preset": "60%",
+    "nkro_support": "6KRO (USB/BT)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/hhkb-topre-key-test/"
+  },
+  {
+    "slug": "thinkpad-keyboard-key-test",
+    "brand": "Lenovo",
+    "model": "ThinkPad Internal Keyboard (T/X/P Series)",
+    "switch_architecture": "Precision Scissor Mechanism",
+    "chatter_window_ms": 40,
+    "layout_preset": "TKL",
+    "nkro_support": "6KRO (PS/2 / Internal)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/thinkpad-keyboard-key-test/"
+  },
+  {
+    "slug": "keychron-v1-chatter-test",
+    "brand": "Keychron",
+    "model": "Keychron V1 / V1 Max",
+    "switch_architecture": "Hot-swap Mechanical (K Pro / Jupiter)",
+    "chatter_window_ms": 40,
+    "layout_preset": "75%",
+    "nkro_support": "Full NKRO (Wired)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/keychron-v1-chatter-test/"
+  },
+  {
+    "slug": "keychron-k8-pro-nkro-test",
+    "brand": "Keychron",
+    "model": "Keychron K8 Pro",
+    "switch_architecture": "Gasket Hot-swap Mechanical",
+    "chatter_window_ms": 40,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO (Wired) / 6KRO (BT)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/keychron-k8-pro-nkro-test/"
+  },
+  {
+    "slug": "keychron-q2-pro-key-test",
+    "brand": "Keychron",
+    "model": "Keychron Q2 Pro",
+    "switch_architecture": "Gasket Hot-swap Mechanical",
+    "chatter_window_ms": 40,
+    "layout_preset": "65%",
+    "nkro_support": "Full NKRO (Wired)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/keychron-q2-pro-key-test/"
+  },
+  {
+    "slug": "logitech-mx-keys-chatter-test",
+    "brand": "Logitech",
+    "model": "Logitech MX Keys / MX Keys S",
+    "switch_architecture": "Perfect Stroke Scissor Dome",
+    "chatter_window_ms": 45,
+    "layout_preset": "Full",
+    "nkro_support": "6KRO (Bolt/Unifying/BT)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/logitech-mx-keys-chatter-test/"
+  },
+  {
+    "slug": "logitech-g-pro-x-tkl-test",
+    "brand": "Logitech",
+    "model": "Logitech G Pro X TKL",
+    "switch_architecture": "GX Mechanical (Tactile/Linear/Clicky)",
+    "chatter_window_ms": 35,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/logitech-g-pro-x-tkl-test/"
+  },
+  {
+    "slug": "logitech-g513-double-typing",
+    "brand": "Logitech",
+    "model": "Logitech G513 Carbon",
+    "switch_architecture": "Romer-G / GX Mechanical",
+    "chatter_window_ms": 45,
+    "layout_preset": "Full",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/logitech-g513-double-typing/"
+  },
+  {
+    "slug": "razer-blackwidow-v4-pro-chatter",
+    "brand": "Razer",
+    "model": "Razer BlackWidow V4 Pro",
+    "switch_architecture": "Razer Mechanical (Green/Yellow/Orange)",
+    "chatter_window_ms": 40,
+    "layout_preset": "Full",
+    "nkro_support": "Full NKRO (8000Hz Wired)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/razer-blackwidow-v4-pro-chatter/"
+  },
+  {
+    "slug": "razer-huntsman-v3-pro-rapid-trigger",
+    "brand": "Razer",
+    "model": "Razer Huntsman V3 Pro (TKL)",
+    "switch_architecture": "Analog Optical Gen-2",
+    "chatter_window_ms": 20,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/razer-huntsman-v3-pro-rapid-trigger/"
+  },
+  {
+    "slug": "razer-ornata-v3-key-test",
+    "brand": "Razer",
+    "model": "Razer Ornata V3",
+    "switch_architecture": "Mecha-Membrane Low-Profile",
+    "chatter_window_ms": 45,
+    "layout_preset": "Full",
+    "nkro_support": "6KRO / Gaming NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/razer-ornata-v3-key-test/"
+  },
+  {
+    "slug": "steelseries-apex-pro-tkl-actuation",
+    "brand": "SteelSeries",
+    "model": "SteelSeries Apex Pro TKL (2023/Gen 3)",
+    "switch_architecture": "OmniPoint 2.0/3.0 Hall Effect",
+    "chatter_window_ms": 20,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/steelseries-apex-pro-tkl-actuation/"
+  },
+  {
+    "slug": "steelseries-apex-pro-mini-test",
+    "brand": "SteelSeries",
+    "model": "SteelSeries Apex Pro Mini",
+    "switch_architecture": "OmniPoint 2.0 Hall Effect",
+    "chatter_window_ms": 20,
+    "layout_preset": "60%",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/steelseries-apex-pro-mini-test/"
+  },
+  {
+    "slug": "corsair-k100-rgb-optical-test",
+    "brand": "Corsair",
+    "model": "Corsair K100 RGB (OPX)",
+    "switch_architecture": "Corsair OPX Optical-Mechanical",
+    "chatter_window_ms": 20,
+    "layout_preset": "Full",
+    "nkro_support": "Full NKRO (4000Hz/8000Hz)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/corsair-k100-rgb-optical-test/"
+  },
+  {
+    "slug": "corsair-k65-plus-wireless-test",
+    "brand": "Corsair",
+    "model": "Corsair K65 Plus Wireless",
+    "switch_architecture": "MLX Red Hot-Swap Mechanical",
+    "chatter_window_ms": 35,
+    "layout_preset": "75%",
+    "nkro_support": "Full NKRO (Wired/2.4GHz)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/corsair-k65-plus-wireless-test/"
+  },
+  {
+    "slug": "drunkdeer-a75-rapid-trigger-test",
+    "brand": "DrunkDeer",
+    "model": "DrunkDeer A75 / A75 Pro",
+    "switch_architecture": "Hall Effect Magnetic",
+    "chatter_window_ms": 25,
+    "layout_preset": "75%",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/drunkdeer-a75-rapid-trigger-test/"
+  },
+  {
+    "slug": "akko-5075b-plus-chatter-test",
+    "brand": "Akko",
+    "model": "Akko 5075B Plus",
+    "switch_architecture": "Gasket Hot-swap Mechanical",
+    "chatter_window_ms": 40,
+    "layout_preset": "75%",
+    "nkro_support": "NKRO (Wired) / 6KRO (BT)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/akko-5075b-plus-chatter-test/"
+  },
+  {
+    "slug": "epomaker-th80-pro-key-test",
+    "brand": "Epomaker",
+    "model": "Epomaker TH80 Pro",
+    "switch_architecture": "Hot-swap Mechanical",
+    "chatter_window_ms": 40,
+    "layout_preset": "75%",
+    "nkro_support": "NKRO (Wired) / 6KRO (BT)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/epomaker-th80-pro-key-test/"
+  },
+  {
+    "slug": "asus-rog-azoth-key-test",
+    "brand": "ASUS",
+    "model": "ROG Azoth (Wireless 75%)",
+    "switch_architecture": "ROG NX Hot-Swap Mechanical",
+    "chatter_window_ms": 35,
+    "layout_preset": "75%",
+    "nkro_support": "Full NKRO (Wired/2.4GHz)",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/asus-rog-azoth-key-test/"
+  },
+  {
+    "slug": "hyperx-alloy-origins-chatter-test",
+    "brand": "HyperX",
+    "model": "HyperX Alloy Origins (Core / 65)",
+    "switch_architecture": "HyperX Mechanical (Red/Aqua/Blue)",
+    "chatter_window_ms": 35,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/hyperx-alloy-origins-chatter-test/"
+  },
+  {
+    "slug": "apple-magic-keyboard-touch-id-test",
+    "brand": "Apple",
+    "model": "Apple Magic Keyboard with Touch ID",
+    "switch_architecture": "Scissor Mechanism (Bluetooth/USB)",
+    "chatter_window_ms": 40,
+    "layout_preset": "Mac ANSI",
+    "nkro_support": "6KRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/apple-magic-keyboard-touch-id-test/"
+  },
+  {
+    "slug": "macbook-air-m1-m3-keyboard-test",
+    "brand": "Apple",
+    "model": "MacBook Air (M1 / M2 / M3)",
+    "switch_architecture": "Magic Scissor Mechanism",
+    "chatter_window_ms": 40,
+    "layout_preset": "Mac ANSI",
+    "nkro_support": "6KRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/macbook-air-m1-m3-keyboard-test/"
+  },
+  {
+    "slug": "dell-xps-laptop-keyboard-test",
+    "brand": "Dell",
+    "model": "Dell XPS 13 / 15 / 17 Keyboard",
+    "switch_architecture": "Low-Profile Scissor / Capacitive Row",
+    "chatter_window_ms": 40,
+    "layout_preset": "Full",
+    "nkro_support": "6KRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/dell-xps-laptop-keyboard-test/"
+  },
+  {
+    "slug": "surface-laptop-keyboard-test",
+    "brand": "Microsoft",
+    "model": "Surface Laptop / Type Cover",
+    "switch_architecture": "Magnetic Scissor Mechanism",
+    "chatter_window_ms": 40,
+    "layout_preset": "Full",
+    "nkro_support": "6KRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/surface-laptop-keyboard-test/"
+  },
+  {
+    "slug": "65-percent-ansi-layout-test",
+    "brand": "Universal",
+    "model": "65% Compact ANSI Keyboard",
+    "switch_architecture": "All Switch Types (ANSI 65%)",
+    "chatter_window_ms": 40,
+    "layout_preset": "65%",
+    "nkro_support": "NKRO / 6KRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/65-percent-ansi-layout-test/"
+  },
+  {
+    "slug": "75-percent-mac-win-layout-test",
+    "brand": "Universal",
+    "model": "75% Mac & Windows Keyboard",
+    "switch_architecture": "All Switch Types (ANSI 75%)",
+    "chatter_window_ms": 40,
+    "layout_preset": "75%",
+    "nkro_support": "NKRO / 6KRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/75-percent-mac-win-layout-test/"
+  },
+  {
+    "slug": "tkl-80-percent-layout-test",
+    "brand": "Universal",
+    "model": "TKL (80%) Mechanical Keyboard",
+    "switch_architecture": "All Switch Types (TKL 87-Key)",
+    "chatter_window_ms": 40,
+    "layout_preset": "TKL",
+    "nkro_support": "Full NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/tkl-80-percent-layout-test/"
+  },
+  {
+    "slug": "mac-iso-uk-eu-layout-test",
+    "brand": "Universal",
+    "model": "Mac ISO (UK / EU) Keyboard",
+    "switch_architecture": "All Switch Types (ISO 102/105)",
+    "chatter_window_ms": 40,
+    "layout_preset": "Mac ISO",
+    "nkro_support": "6KRO / NKRO",
+    "live_diagnostic_url": "https://testinput.com/keyboard-test/mac-iso-uk-eu-layout-test/"
+  }
+]
